@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="47" viewBox="0 0 184 47"><style>
+.accent { fill: #00ccdd; } .body { fill: #c9d1d9; } .heading { fill: #e6edf3; } .arrow { stroke: #00ccdd; }
+@media (prefers-color-scheme: light) { .accent { fill: #007983; } .body { fill: #39444e; } .heading { fill: #1f2328; } .arrow { stroke: #007983; } }
+</style><text x="0" y="36" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="40" letter-spacing="-2" class="accent">zwix</text><text x="84" y="36" font-family="ui-monospace, Consolas, monospace" font-size="19" letter-spacing="-.6" class="accent">.works</text><path d="M155 32 L169 18 M157 18 H169 V30" class="arrow" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
